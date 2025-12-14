@@ -1,0 +1,382 @@
+:root {
+    --yasil: #54d154;
+}
+header {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    text-align: center;
+    height: 100vh;
+    padding: 5px 30px;
+    background: url('../img/headerbg.jpg') center/cover;
+}
+menu li { padding: 0 10px; }
+menu li a {
+    font: bold 1em 'Proxima Nova';
+    color: #fff;
+}
+h1 {
+    font: bold 2em Montserrat;
+    text-transform: capitalize;
+    color: #fff;
+}
+h2 {
+    font: 1.25em 'Montserrat';
+    text-transform: uppercase;
+    letter-spacing: 4px;
+    color: #828181;
+}
+h3 {
+    font: bold 1.5em 'Proxima Nova';
+    color: #818181;
+    padding: 20px 0
+}
+h5{
+    font: 1em "Proxima Nova";
+    color: #fff;
+    text-align: center;
+    padding: 10px;
+}
+h6 {
+    font: 1em 'Open Sans';
+    color: #b7b3b3;
+}
+hr {
+    border: none;
+    height: 2px;
+    width: 40px;
+    background: #828181;
+}
+.bg-yasil h2 { color: #207b20 }
+.bg-yasil hr { background: #207b20 }
+.bg-yasil h6 { color: #2b9b2b}
+
+#search  { display: flex; } 
+#search>* {
+    height: 27px;
+    border: none;
+    background: #ffffffcc;
+    padding: 6px 15px;
+}
+#search [type="search"] { border-radius: 14px 0 0 14px;}
+#search [type="submit"] { border-radius: 0 15px 14px 0;}
+#search [type="submit"] img { height: 14px;}
+
+.workhead button{
+    height: 50px;
+    width: 200px;
+    border: 1px solid #54d154;
+    font: 1.3em 'Proxima Nova';
+    background: #54d154;
+    color: #fff;
+    padding: 6px 20px;
+    border-radius: 30px;
+    margin: 30px;
+}
+.scroll a{
+    height: 27px;
+    border: none;
+    background: #ffffffcc;
+    padding: 6px 15px;
+    border-radius: 14px ;
+}
+.scroll{
+    padding: 20px;
+}
+main section { 
+    padding: 40px 0;
+    text-align: center;
+}
+#art3 { padding: 48px 0; }
+#art3 article {  padding: 24px 15px; }
+.btn1 {
+    display: inline-block;
+    background: var(--yasil);
+    border-radius: 1em;
+    color: #fff;
+    font: bold 1em 'Proxima Nova';
+    padding: 6px 15px;
+    margin: 20px;
+}
+.icon {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 140px;
+    width: 140px;
+    background: #e1f3e1;
+    border-radius: 30px;
+    font-size: 4.5em;
+    color: var(--yasil);
+    margin: auto;
+}
+
+#btn3  { 
+    display: flex; 
+    justify-content: center;
+    padding: 50px
+} 
+#btn3 button {
+    height: 33px;
+    border: 1px solid #2b9b2b;
+    font: 1em 'Proxima Nova';
+    background: #fff;
+    color: #2b9b2b;
+    padding: 6px 20px;
+}
+#btn3 button:first-child { border-radius: 1em 0 0 1em ;}
+#btn3 button:last-child { border-radius: 0 1em 1em 0;}
+
+#btn3 button.active { 
+    background: #2b9b2b;
+    color:  #fff;
+}
+#gallery img {
+    width: 100%;
+    padding: 10px 20px;
+}
+.view{padding: 40px;}
+
+.view button { 
+    height: 33px;
+    border: 1px solid #2b9b2b;
+    border-radius: 1em;
+    font: 1em 'Proxima Nova';
+    background: #207b20;
+    color: #fff;
+    padding: 6px 20px
+}
+.bg-ag p{
+    font: 1em "Proxima Nova" ;
+    color: #444444;
+    text-align: center;
+    padding: 20px;
+}
+.bg-ag img{
+    width: 200px;
+    padding: 25px;
+}
+#clients img{
+    width: 40%;
+    padding: 10px 20px;
+}
+.seeclients{padding: 60px;}
+.seeclients button{
+    height: 33px;
+    border: 1px solid #dcdcdc;
+    border-radius: 1em;
+    font: 1em 'Proxima Nova';
+    background: #dcdcdc;
+    color: #a59d9d;
+    padding: 6px 20px
+}
+.staff{
+    padding: 20px 0;
+}
+.team img{
+    width: 125px;
+    height: 125px;
+    object-fit: cover;
+    border-radius: 50%;
+    object-position: top;
+}
+.team hr{
+    width: 2px;
+    height: 80px;
+}
+.team .social{
+    width: 85px;
+    height: 30px;
+    border-radius: 15px;
+    background: #c6e9c6;
+    padding: 5px;
+    align-items: center;
+    margin: auto;
+}
+.work{
+    height: 90px;
+    width: 100%;
+    background: #3eba3e;
+}
+.work button{
+    height: 33px;
+    border: 1px solid #54d154;
+    font: 1em 'Proxima Nova';
+    background: #54d154;
+    color: #fff;
+    padding: 6px 20px;
+    border-radius: 20px;
+    margin: 30px;
+    box-shadow: 10px 10px 10px 10px 10px #38a838;
+}
+.fa-basketball{color: #ea4c89;}
+.fa-behance{color: #0061ff;}
+.fa-twitter{color: #00aced;}
+
+.cnt3{
+    padding: 0 70px;
+}
+.cnt3 article{
+    padding: 30px;
+    width: 330px;
+}
+.cnt3 h2{
+    text-align: center;
+}
+.cnt3 p{
+    font: 1em "Proxima Nova";
+    color: #dcdcdc;
+    text-align: center;
+}
+.cnt3 .social{
+    width: 85px;
+    height: 30px;
+    border-radius: 15px;
+    background: #e6e7e6;
+    padding: 5px;
+    align-items: center;
+    margin: auto;
+}
+.post{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 10px;
+}
+.post p{padding: 1px;}
+.postxt1 a{
+    background: #54d154;
+    color: #fff;
+    margin: 0 10px;
+    font: .75em "Montserrat";
+    padding: 3px;
+}
+.postxt2 a{
+    background: #ffba00;
+    color: #fff;
+    margin: 0 10px;
+    font: .75em "Montserrat";
+    padding: 3px;
+
+}
+.postxt3 a{
+    background: #089dea;
+    color: #fff;
+    margin: 0 10px;
+    font: .75em "Montserrat";
+    padding: 3px;
+
+}
+.postxt4 a{
+    background: #f34d03;
+    color: #fff;
+    margin: 0 10px;
+    font: .75em "Montserrat";
+    padding: 3px;
+
+}
+.post img{
+    width: 55px;
+    height: 55px;
+}
+article input{
+    width: 325px;
+    height: 35px;
+}
+article textarea{
+    width: 325px;
+    height: 130px;
+    color: #757575;
+}
+.bg-qara h2{
+    padding: 20px 0 0 0;
+    text-align: center;
+    color: #111;
+}
+.bg-qara hr{background: #111;}
+article button{
+    width: 325px;
+    height: 35px;
+    background: #2b9b2b;
+    color: #fff;
+}
+.seem{
+    padding:50px 60px;
+}
+.seen img{ padding:50px 60px;
+}
+
+.bg-ag { background-color: #fff; }
+.bg-yasil { background-color: var(--yasil); }
+.bg-boz { background-color: #f1f1f1; }
+.bg-acigqara { background-color: #333;}
+.bg-qara{ background-color: #222;}
+
+@media only screen and (min-width: 768px) {
+    nav { 
+        display: flex; 
+        justify-content: space-between;
+        width: 100%;
+    } 
+    menu { 
+        order: -1; 
+        display: flex;
+    }
+    menu li a:hover, menu li a.active { 
+        font-weight: bold;
+        border-top: 5px solid var(--yasil);
+    }
+    h1 { font-size: 3.5em }
+    #art3 {
+        display: flex;
+    }
+    #btn3 button:hover { 
+        background: #2b9b2b;
+        color:  #fff;
+    }
+    #gallery  { 
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 20px;
+        max-width: 980px;
+        margin: auto;
+    }
+    #gallery img {
+        width: 160px;
+        height: 160px;
+        object-fit: cover;
+        padding: 0;
+    }
+    #clients {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 65px;
+        max-width: 980px;
+        margin: auto;
+    }
+    #clients img{
+        width: 160px;
+        height: 160px;
+        object-fit: contain;
+        padding: 0;
+    }
+    .team{
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+    .staff{
+        padding: 50px;
+    }
+    .cnt3{
+        display: flex;
+        align-items: center;
+        justify-content: space-around;
+        padding: 50px;
+    }
+    .seem{padding:50px 110px;}
+    .seen img{ padding:50px 110px;}
+}
